@@ -27,6 +27,14 @@ I'm a software developer and the founder of **CivByte**. I enjoy turning ideas i
 
 ## 🚀 Selected projects
 
+### [QuoteFlow — Client & Quotation Management](https://github.com/civbyte/civbyte-quoteflow)
+
+A responsive business application for managing clients, creating quotations, exporting PDFs and recording payment status. Includes a local interactive demo and configurable Firebase email verification.
+
+**Stack:** JavaScript · Vite · Firebase Auth · Firestore · jsPDF
+
+[View source, screenshots and setup →](https://github.com/civbyte/civbyte-quoteflow)
+
 ### [CivByte — Business Website](https://civbyte.online)
 
 A business website for CivByte, designed to present software development services and provide a way for potential clients to get in touch.
