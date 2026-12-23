@@ -6,7 +6,7 @@
 
 **Building practical software that solves real-world problems.**
 
-[🌐 CivByte](https://civbyte.web.app) &nbsp; • &nbsp; [💼 LinkedIn](https://www.linkedin.com/in/rihan-khan-ba13a01ba) &nbsp; • &nbsp; 🇮🇳 India
+[🌐 CivByte](https://civbyte.online) &nbsp; • &nbsp; [💼 LinkedIn](https://www.linkedin.com/in/rihan-khan-ba13a01ba) &nbsp; • &nbsp; 🇮🇳 India
 
 </div>
 
@@ -27,13 +27,13 @@ I'm a software developer and the founder of **CivByte**. I enjoy turning ideas i
 
 ## 🚀 Featured project
 
-### [CivByte — Business Website](https://civbyte.web.app)
+### [CivByte — Business Website](https://civbyte.online)
 
 A business website for CivByte, designed to present software development services and provide a way for potential clients to get in touch.
 
 **Focus:** web development · business presence · usability
 
-[Visit the website →](https://civbyte.web.app)
+[Visit the website →](https://civbyte.online)
 
 ## 🤝 Let's work together
 
