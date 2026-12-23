@@ -25,7 +25,7 @@ I'm a software developer and the founder of **CivByte**. I enjoy turning ideas i
 | **Automation** | Practical workflows and tools that reduce repetitive tasks |
 | **Technical interests** | JavaScript, React, Node.js, APIs and Firebase |
 
-## 🚀 Featured project
+## 🚀 Selected projects
 
 ### [CivByte — Business Website](https://civbyte.online)
 
@@ -34,6 +34,14 @@ A business website for CivByte, designed to present software development service
 **Focus:** web development · business presence · usability
 
 [Visit the website →](https://civbyte.online)
+
+### [Jarvis — Desktop Assistant](https://github.com/civbyte/jarvis-desktop-assistant)
+
+A Python desktop automation prototype for launching apps, keeping local notes and memory, and reporting system information. Supports voice commands and a keyboard-only mode.
+
+**Stack:** Python · SpeechRecognition · pyttsx3 · psutil
+
+[View source and setup instructions →](https://github.com/civbyte/jarvis-desktop-assistant)
 
 ## 🤝 Let's work together
 
